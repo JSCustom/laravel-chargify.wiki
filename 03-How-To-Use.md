@@ -242,3 +242,53 @@ POST
     }
 }
 ```
+
+### List Subscription
+
+Please see documentation [here](https://developers.maxio.com/docs/api-docs/51c68dd4dcb2b-list-subscriptions)
+
+**Controller**
+
+```bash
+\JSCustom\Chargify\Http\Controllers\Subscriptions\ChargifySubscriptionController
+```
+
+**URL**
+
+```bash
+{{url}}/api/chargify/subscription
+```
+
+**Parameters**
+
+```bash
+{
+  "page": 1,
+  "per_page": 10,
+}
+```
+
+**Method**
+
+```bash
+GET
+```
+
+**Headers**
+
+```bash
+{
+  "Accept": "application/json"
+}
+```
+
+**Sample Response**
+
+```bash
+{
+  "status": true,
+  "code": 201,
+  "message": "Subscription created.",
+  "result": []
+}
+```
