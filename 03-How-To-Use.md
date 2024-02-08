@@ -1,10 +1,20 @@
+Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/JSCustom/laravel-chargify/blob/master/src/assets/postman/Laravel_Chargify.postman_collection.json).
+
 ## Customers
+
+**Features**
+
+- Create Customer
+- List or Find Customers
+- Read Customer
+- Update Customer
+- Delete Customer
+- Read Customer by Reference
+- List Customer Subscriptions
 
 Coming soon!
 
 ## Subscriptions
-
-Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/JSCustom/laravel-chargify/blob/master/src/assets/postman/Laravel_Chargify.postman_collection.json).
 
 **Features**
 
