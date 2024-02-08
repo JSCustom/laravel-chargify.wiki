@@ -2,7 +2,7 @@ Install the .env file:
 
 ```bash
 CHARGIFY_BASE_API_URL=<chargify_base_api_url>
-CHARGIFY_API_KEY=<chargify_api_key
+CHARGIFY_API_KEY=<chargify_api_key>
 ```
 
 Install the package using composer:
