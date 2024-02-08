@@ -12,31 +12,31 @@ Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit
 - Read Customer by Reference
 - List Customer Subscriptions
 
-### Create Subscription
+### Create Customer
 
-Please see documentation [here](https://developers.maxio.com/docs/api-docs/d571659cf0f24-create-subscription)
+Please see documentation [here](https://developers.maxio.com/docs/api-docs/18237bcfe5cbb-create-customer)
 
 **URL**
 
 ```bash
-{{url}}/api/chargify/subscription
+{{url}}/api/chargify/customer
 ```
 
 **Form Data**
 
 ```bash
 {
-    "first_name": "< string >",
-    "last_name": "< string >",
-    "email": "< string >",
-    "organization": "< string >",
-    "zip": "< string >",
-    "state": "< string >",
-    "country": "< string >",
-    "city": "< string >",
-    "address": "< string >",
-    "phone": "< string >",
-    "reference": "< string >"
+    "first_name": "<string>",
+    "last_name": "<string>",
+    "email": "<string>",
+    "organization": "<string>",
+    "zip": "<string>",
+    "state": "<string>",
+    "country": "<string>",
+    "city": "<string>",
+    "address": "<string>",
+    "phone": "<string>",
+    "reference": "<string>"
 }
 ```
 
@@ -62,29 +62,29 @@ POST
     "code": 201,
     "message": "Customer created.",
     "result": {
-        "first_name": "Wade",
-        "last_name": "Wilson",
-        "email": "wade.wilson@example.com",
+        "first_name": "<string>",
+        "last_name": "<string>",
+        "email": "<string>",
         "cc_emails": null,
         "organization": null,
-        "reference": "man",
-        "id": 75206568,
-        "created_at": "2024-02-09T02:02:23+11:00",
-        "updated_at": "2024-02-09T02:02:23+11:00",
-        "address": "29 Sweeney Street",
+        "reference": "<string>",
+        "id": <integer>,
+        "created_at": "<date-time>",
+        "updated_at": "<date-time>",
+        "address": "<string>",
         "address_2": null,
-        "city": "Emerald",
-        "state": "NSW",
-        "state_name": "New South Wales",
-        "zip": "2003",
-        "country": "AU",
-        "country_name": "Australia",
-        "phone": null,
-        "verified": false,
+        "city": "<string>",
+        "state": "<string>",
+        "state_name": "<string>",
+        "zip": "<string>",
+        "country": "<string>",
+        "country_name": "<string>",
+        "phone": "<string>",
+        "verified": <boolean>,
         "portal_customer_created_at": null,
         "portal_invite_last_sent_at": null,
         "portal_invite_last_accepted_at": null,
-        "tax_exempt": false,
+        "tax_exempt": <boolean>,
         "vat_number": null,
         "parent_id": null,
         "locale": null
@@ -115,23 +115,23 @@ Please see documentation [here](https://developers.maxio.com/docs/api-docs/d5716
 
 ```bash
 {
-  "product_handle": "<product_handle>",
-  "first_name": "<first_name>",
-  "last_name": "<last_name>",
-  "email": "<email_address>",
-  "zip": "<zip_code>",
-  "state": "<state>",
-  "country": "<country>",
-  "city": "<city>",
-  "address": "<address_line>",
-  "full_number": "<card_number>",
-  "expiration_month": "<card_expiration_month> (i.e. 02)",
-  "expiration_year": "<card_expiration_year> (i.e. 2025)",
-  "billing_zip": "<billing_zip_code>",
-  "billing_state": "<billing_state>",
-  "billing_country": "<billing_country>",
-  "billing_city": "<billing_city>",
-  "billing_address": "<billing_address_line>"
+    "product_handle": "<string>",
+    "first_name": "<string>",
+    "last_name": "<string>",
+    "email": "<string>",
+    "zip": "<string>",
+    "state": "<string>",
+    "country": "<string>",
+    "city": "<string>",
+    "address": "<string>",
+    "full_number": "<string>",
+    "expiration_month": "<string> (i.e. 02)",
+    "expiration_year": "<string> (i.e. 2025)",
+    "billing_zip": "<string>",
+    "billing_state": "<string>",
+    "billing_country": "<string>",
+    "billing_city": "<string>",
+    "billing_address": "<string>"
 }
 ```
 
