@@ -145,7 +145,7 @@ POST
 
 ```bash
 {
-  "Accept": "application/json"
+    "Accept": "application/json"
 }
 ```
 
@@ -153,44 +153,45 @@ POST
 
 ```bash
 {
-  "status": true,
-  "code": 201,
-  "message": "Subscription created.",
-  "result": {
-    "id: 72139201,
-    "state": "active",
-    "payment_collection_method": "automatic",
-    "signup_payment_id": 1012591427,
-    "product_version_number": 1,
-    "payment_type": "credit_card",
-    "product_price_point_id": 2230827,
-    "currency": "AUD",
-    "customer": {
-      "id": 75199616,
-      "first_name": "Patrick",
-      "last_name": "Brewer",
-      "organization": null,
-      "email": "patrick.brewer@example.com",
-      "address": "29 Sweeney Street",
-      "city": "Emerald",
-      "state": "NSW",
-      "state_name": "New South Wales",
-      "zip": "2003",
-      "country": "AU",
-      "country_name": "Australia"
-    },
-    "product": {
-      "id": 6376249,
-      "name": "Product-1",
-      "handle": "product-1",
-      "description": "Product 1 description here.",
-      "interval": 1,
-      "interval_unit": "month",
-      "tax_code": "GST",
-      "version_number": 1,
-      "default_product_price_point_id": 2230827,
-      "product_price_point_id": 2230827,
-      "product_price_point_name": "Original"
+    "status": true,
+    "code": 201,
+    "message": "Subscription created.",
+    "result": {
+        "id: <integer>,
+        "state": "<string>",
+        "payment_collection_method": "<string>",
+        "signup_payment_id": <integer>,
+        "product_version_number": <integer>,
+        "payment_type": "<string>",
+        "product_price_point_id": 2230827,
+        "currency": "<string>",
+        "customer": {
+            "id": <integer>,
+            "first_name": "<string>",
+            "last_name": "<string>",
+            "organization": null,
+            "email": "<string>",
+            "address": "<string>",
+            "city": "<string>",
+            "state": "<string>",
+            "state_name": "<string>",
+            "zip": "<string>",
+            "country": "<string>",
+            "country_name": "<string>"
+        },
+        "product": {
+            "id": <integer>,
+            "name": "<string>",
+            "handle": "<string>",
+            "description": "<string>",
+            "interval": <integer>,
+            "interval_unit": "<string>",
+            "tax_code": "<string>",
+            "version_number": <integer>,
+            "default_product_price_point_id": <integer>,
+            "product_price_point_id": <integer>,
+            "product_price_point_name": "<string>"
+        }
     }
 }
 ```
@@ -198,12 +199,6 @@ POST
 ### List Subscription
 
 Please see documentation [here](https://developers.maxio.com/docs/api-docs/51c68dd4dcb2b-list-subscriptions)
-
-**Controller**
-
-```bash
-\JSCustom\Chargify\Http\Controllers\Subscriptions\ChargifySubscriptionController
-```
 
 **URL**
 
@@ -215,8 +210,8 @@ Please see documentation [here](https://developers.maxio.com/docs/api-docs/51c68
 
 ```bash
 {
-  "page": 1,
-  "per_page": 10,
+    "page": 1,
+    "per_page": 10,
 }
 ```
 
@@ -230,7 +225,7 @@ GET
 
 ```bash
 {
-  "Accept": "application/json"
+    "Accept": "application/json"
 }
 ```
 
