@@ -28,3 +28,7 @@ Do a quick migration:
 ```bash
 php artisan migrate --path=/database/migrations/chargify
 ```
+
+Download Postman API
+
+Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/JSCustom/laravel-chargify/blob/master/src/assets/postman/Laravel_Chargify.postman_collection.json).
