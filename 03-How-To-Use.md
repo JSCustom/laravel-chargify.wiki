@@ -160,8 +160,8 @@ GET
 ```bash
 {
   "status": true,
-  "code": 201,
-  "message": "Subscription created.",
+  "code": 200,
+  "message": "Subscription list.",
   "result": [
     {
       "id: 72139201,
@@ -249,8 +249,8 @@ PUT
 ```bash
 {
   "status": true,
-  "code": 201,
-  "message": "Subscription created.",
+  "code": 200,
+  "message": "Subscription updated.",
   "result": {
     "id: 72139201,
     "state": "active",
