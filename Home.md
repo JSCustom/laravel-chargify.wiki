@@ -1,1 +1,3 @@
-Welcome to the laravel-chargify wiki!
+Welcome! The purpose of this package is to integrate [Chargify](https://www.maxio.com/chargify) seamlessly to any Laravel project.
+
+Click [here](https://github.com/JSCustom/laravel-chargify/wiki/2-Installation) to start.
