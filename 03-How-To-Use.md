@@ -12,8 +12,6 @@ Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit
 - Read Customer by Reference
 - List Customer Subscriptions
 
-Coming soon!
-
 ## Subscriptions
 
 **Features**
