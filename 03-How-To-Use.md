@@ -92,6 +92,54 @@ POST
 }
 ```
 
+### Read Customer
+
+Please see documentation [here](https://developers.maxio.com/docs/api-docs/4803917f59c53-read-customer)
+
+**URL**
+
+```bash
+{{url}}/api/chargify/customer/{{id}}
+```
+
+**Method**
+
+```bash
+GET
+```
+
+**Headers**
+
+```bash
+{
+    "Accept": "application/json"
+}
+```
+
+**Sample Response**
+
+```bash
+{
+    "status": true,
+    "code": 200,
+    "message": "Customer details.",
+    "result": {
+        "id": <integer>,
+        "first_name": "<string>",
+        "last_name": "<string>",
+        "organization": null,
+        "email": "<string>",
+        "address": "<string>",
+        "city": "<string>",
+        "state": "<string>",
+        "state_name": "<string>",
+        "zip": "<string>",
+        "country": "<string>",
+        "country_name": "<string>"
+    }
+}
+```
+
 ## Subscriptions
 
 **Features**
@@ -367,12 +415,6 @@ PUT
 ### Read Subscription
 
 Please see documentation [here](https://developers.maxio.com/docs/api-docs/8cff5c3170d4b-read-subscription)
-
-**Controller**
-
-```bash
-\JSCustom\Chargify\Http\Controllers\Subscriptions\ChargifySubscriptionController
-```
 
 **URL**
 
