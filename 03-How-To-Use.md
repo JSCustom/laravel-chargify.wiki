@@ -68,7 +68,7 @@ POST
 }
 ```
 
-**Response**
+**Sample Response**
 
 ```bash
 {
