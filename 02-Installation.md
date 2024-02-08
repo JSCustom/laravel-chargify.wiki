@@ -1,4 +1,4 @@
-Install the .env file:
+In the .env file:
 
 ```bash
 CHARGIFY_BASE_API_URL=<chargify_base_api_url>
