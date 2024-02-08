@@ -36,20 +36,20 @@ JSCustom\ Chargify\Models\ChargifySubscription
 {
   "product_handle": "PRODUCT_HANDLE",
   "first_name": "FIRST_NAME",
-"last_name": "LAST_NAME",
-email:patrick.brewer@example.com
-zip:2003
-state:NSW
-country:AU
-city:Emerald
-address:29 Sweeney Street
-full_number:4111111111111111
-expiration_month:10
-expiration_year:2027
-billing_zip:2003
-billing_state:NSW
-billing_country:AU
-billing_city:Emerald
-billing_address:29 Sweeney Street
+  "last_name": "LAST_NAME",
+  "email": "EMAIL_ADDRESS",
+  "zip": "ZIP_CODE",
+  "state": "STATE",
+  "country": "COUNTRY",
+  "city": "CITY",
+  "address": "ADDRESS_LINE",
+  "full_number": "CARD_NUMBER",
+  "expiration_month": "CARD_EXPIRATION_MONTH (i.e. 02)",
+  "expiration_year": "CARD_EXPIRATION_YEAR (i.e. 2025)",
+  "billing_zip": "BILLING_ZIP_CODE",
+  "billing_state": "BILLING_STATE",
+  "billing_country": "BILLING_COUNTRY",
+  "billing_city": "BILLING_CITY",
+  "billing_address": "BILLING_ADDRESS_LINE"
 }
 ```
