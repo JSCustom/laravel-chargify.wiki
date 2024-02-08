@@ -1,4 +1,4 @@
-### Subscription
+## Subscription
 
 **Features**
 
@@ -16,7 +16,7 @@ JSCustom\ Chargify\Models\ChargifyProduct
 JSCustom\ Chargify\Models\ChargifySubscription
 ```
 
-## Create Subscription API
+### Create Subscription API
 
 **Controller**
 
