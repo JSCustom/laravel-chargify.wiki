@@ -289,3 +289,80 @@ PUT
     }
 }
 ```
+
+### Read Subscription
+
+Please see documentation [here](https://developers.maxio.com/docs/api-docs/8cff5c3170d4b-read-subscription)
+
+**Controller**
+
+```bash
+\JSCustom\Chargify\Http\Controllers\Subscriptions\ChargifySubscriptionController
+```
+
+**URL**
+
+```bash
+{{url}}/api/chargify/subscription/{{subscriptionID}}
+```
+
+**Method**
+
+```bash
+GET
+```
+
+**Headers**
+
+```bash
+{
+  "Accept": "application/json"
+}
+```
+
+**Sample Response**
+
+```bash
+{
+  "status": true,
+  "code": 201,
+  "message": "Subscription created.",
+  "result": {
+    "id: 72139201,
+    "state": "active",
+    "payment_collection_method": "automatic",
+    "signup_payment_id": 1012591427,
+    "product_version_number": 1,
+    "payment_type": "credit_card",
+    "product_price_point_id": 2230827,
+    "currency": "AUD",
+    "customer": {
+      "id": 75199616,
+      "first_name": "Patrick",
+      "last_name": "Brewer",
+      "organization": null,
+      "email": "patrick.brewer@example.com",
+      "address": "29 Sweeney Street",
+      "city": "Emerald",
+      "state": "NSW",
+      "state_name": "New South Wales",
+      "zip": "2003",
+      "country": "AU",
+      "country_name": "Australia"
+    },
+    "product": {
+      "id": 6376249,
+      "name": "Product-1",
+      "handle": "product-1",
+      "description": "Product 1 description here.",
+      "interval": 1,
+      "interval_unit": "month",
+      "tax_code": "GST",
+      "version_number": 1,
+      "default_product_price_point_id": 2230827,
+      "product_price_point_id": 2230827,
+      "product_price_point_name": "Original"
+    }
+  }
+}
+```
