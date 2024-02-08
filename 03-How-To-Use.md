@@ -18,7 +18,7 @@ JSCustom\ Chargify\Models\ChargifySubscription
 
 ### Create Subscription
 
-For reference: https://developers.maxio.com/docs/api-docs/d571659cf0f24-create-subscription
+Please see documentation [here] (https://developers.maxio.com/docs/api-docs/d571659cf0f24-create-subscription)
 
 **Controller**
 
