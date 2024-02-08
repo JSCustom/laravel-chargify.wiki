@@ -111,8 +111,7 @@ POST
       "version_number": 1,
       "default_product_price_point_id": 2230827,
       "product_price_point_id": 2230827,
-      "product_price_point_name": "Original",
-      "product_price_point_handle": "uuid:ea58a460-4d36-013b-c6f4-06de0fa030d9",
+      "product_price_point_name": "Original"
     }
 }
 ```
