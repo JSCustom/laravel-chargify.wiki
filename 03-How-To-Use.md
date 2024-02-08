@@ -12,6 +12,86 @@ Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit
 - Read Customer by Reference
 - List Customer Subscriptions
 
+### Create Subscription
+
+Please see documentation [here](https://developers.maxio.com/docs/api-docs/d571659cf0f24-create-subscription)
+
+**URL**
+
+```bash
+{{url}}/api/chargify/subscription
+```
+
+**Form Data**
+
+```bash
+{
+    "first_name": "< string >",
+    "last_name": "< string >",
+    "email": "< string >",
+    "organization": "< string >",
+    "zip": "< string >",
+    "state": "< string >",
+    "country": "< string >",
+    "city": "< string >",
+    "address": "< string >",
+    "phone": "< string >",
+    "reference": "< string >"
+}
+```
+
+**Method**
+
+```bash
+POST
+```
+
+**Headers**
+
+```bash
+{
+    "Accept": "application/json"
+}
+```
+
+**Sample Response**
+
+```bash
+{
+    "status": true,
+    "code": 201,
+    "message": "Customer created.",
+    "result": {
+        "first_name": "Wade",
+        "last_name": "Wilson",
+        "email": "wade.wilson@example.com",
+        "cc_emails": null,
+        "organization": null,
+        "reference": "man",
+        "id": 75206568,
+        "created_at": "2024-02-09T02:02:23+11:00",
+        "updated_at": "2024-02-09T02:02:23+11:00",
+        "address": "29 Sweeney Street",
+        "address_2": null,
+        "city": "Emerald",
+        "state": "NSW",
+        "state_name": "New South Wales",
+        "zip": "2003",
+        "country": "AU",
+        "country_name": "Australia",
+        "phone": null,
+        "verified": false,
+        "portal_customer_created_at": null,
+        "portal_invite_last_sent_at": null,
+        "portal_invite_last_accepted_at": null,
+        "tax_exempt": false,
+        "vat_number": null,
+        "parent_id": null,
+        "locale": null
+    }
+}
+```
+
 ## Subscriptions
 
 **Features**
@@ -21,24 +101,9 @@ Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit
 - Update Subscription
 - Read Subscription
 
-
-**Models**
-
-```bash
-JSCustom\Chargify\Models\ChargifyCustomer
-JSCustom\ Chargify\Models\ChargifyProduct
-JSCustom\ Chargify\Models\ChargifySubscription
-```
-
 ### Create Subscription
 
 Please see documentation [here](https://developers.maxio.com/docs/api-docs/d571659cf0f24-create-subscription)
-
-**Controller**
-
-```bash
-\JSCustom\Chargify\Http\Controllers\Subscriptions\ChargifySubscriptionController
-```
 
 **URL**
 
