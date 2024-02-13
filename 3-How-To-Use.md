@@ -3,5 +3,6 @@ Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit
 ## Table of Contents
 
 - [3.1 Customers](https://github.com/JSCustom/laravel-chargify/wiki/3.1-Customers)
-- [3.2 Products](https://github.com/JSCustom/laravel-chargify/wiki/3.2-Products)
-- [3.3 Subscriptions](https://github.com/JSCustom/laravel-chargify/wiki/3.3-Subscriptions)
+- [3.2 Product Families](https://github.com/JSCustom/laravel-chargify/wiki/3.2-Product-Families)
+- [3.3 Products](https://github.com/JSCustom/laravel-chargify/wiki/3.3-Products)
+- [3.4 Subscriptions](https://github.com/JSCustom/laravel-chargify/wiki/3.4-Subscriptions)
