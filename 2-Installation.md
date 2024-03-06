@@ -5,6 +5,8 @@ CHARGIFY_BASE_API_URL=
 CHARGIFY_API_KEY=
 ```
 
+*(Note: In order to grab and generate the correct keys, please follow the steps [here](https://github.com/JSCustom/laravel-chargify/wiki/4-FAQs))*
+
 Install the package using composer:
 
 ```bash
