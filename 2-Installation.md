@@ -1,8 +1,8 @@
-In the .env file:
+Update or add the following to your .env file:
 
 ```bash
-CHARGIFY_BASE_API_URL=<chargify_base_api_url>
-CHARGIFY_API_KEY=<chargify_api_key>
+CHARGIFY_BASE_API_URL=
+CHARGIFY_API_KEY=
 ```
 
 Install the package using composer:
@@ -23,7 +23,7 @@ Export the migration files:
 php artisan vendor:publish --provider="JSCustom\Chargify\Providers\ChargifyServiceProvider" --tag="migrations"
 ```
 
-Do a quick migration:
+Run a quick migration:
 
 ```bash
 php artisan migrate --path=/database/migrations/chargify
